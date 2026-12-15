@@ -5,9 +5,11 @@ import ShinyText from "@/components/reactbits/ShinyText";
 import RotatingText from "@/components/reactbits/RotatingText";
 import FadeContent from "@/components/reactbits/FadeContent";
 import LogoLoop from "@/components/reactbits/LogoLoop";
+import { TiltFrame } from "@/components/ui/TiltFrame";
 import { LinkButton, PrimaryCTA } from "@/components/ui/Button";
 import { Container } from "@/components/ui/Container";
 import { AgentConsole } from "@/components/diagrams/AgentConsole";
+import { Stats } from "@/components/sections/Stats";
 import { services } from "@/content/services";
 import { CTA } from "@/content/site";
 
@@ -32,7 +34,7 @@ export function Hero() {
               </span>
             </FadeContent>
 
-            <h1 className="font-display mt-7 text-[40px] font-semibold leading-[1.04] sm:text-6xl lg:text-[68px]">
+            <h1 className="font-display mt-7 text-[44px] font-semibold leading-[1.0] tracking-[-0.03em] sm:text-7xl lg:text-[76px]">
               <BlurText text="Your marketing team, powered by intelligent agents." delay={90} animateBy="words" direction="bottom" stepDuration={0.45} />
             </h1>
 
@@ -52,8 +54,10 @@ export function Hero() {
             </FadeContent>
           </div>
 
-          <FadeContent delay={400} duration={1000} className="animate-float">
-            <AgentConsole />
+          <FadeContent delay={400} duration={1000}>
+            <TiltFrame>
+              <AgentConsole />
+            </TiltFrame>
           </FadeContent>
         </div>
 
@@ -90,8 +94,10 @@ export function Hero() {
         </FadeContent>
       </Container>
 
+      <Stats />
+
       {/* React Bits · LogoLoop (text capsules, no client logos) */}
-      <div className="border-t border-white/10 bg-black/20 py-5">
+      <div className="border-b border-white/10 bg-black/20 py-5">
         <LogoLoop
           speed={42}
           gap={14}

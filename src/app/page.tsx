@@ -3,6 +3,7 @@ import { CoreOffer } from "@/components/sections/CoreOffer";
 import { Problem } from "@/components/sections/Problem";
 import { HowItWorks } from "@/components/sections/HowItWorks";
 import { Differentiators } from "@/components/sections/Differentiators";
+import { Manifesto } from "@/components/sections/Manifesto";
 import { ServicePillars } from "@/components/sections/ServicePillars";
 import { Connected } from "@/components/sections/Connected";
 import { OSSection } from "@/components/sections/OSSection";
@@ -31,6 +32,7 @@ export default function HomePage() {
       <Problem />
       <HowItWorks />
       <Differentiators />
+      <Manifesto text="Specialists set the strategy. Claude reasons over your business context. Specialized agents execute every day. Nothing moves without a human decision." />
       <ServicePillars />
       <Connected tone="mist" />
       <OSSection />

@@ -65,7 +65,7 @@ export function SectionHeader({
   return (
     <FadeContent blur duration={900} className={cn("mb-12 max-w-3xl sm:mb-16", align === "center" && "mx-auto text-center", className)}>
       {eyebrow && <Eyebrow dark={dark} className={align === "center" ? "justify-center" : ""}>{eyebrow}</Eyebrow>}
-      <h2 className={cn("font-display mt-4 text-3xl font-semibold leading-[1.1] sm:text-4xl lg:text-[46px]", dark ? "text-white" : "text-ink")}>
+      <h2 className={cn("font-display mt-4 text-[32px] font-semibold leading-[1.06] tracking-[-0.02em] sm:text-[42px] lg:text-[52px]", dark ? "text-white" : "text-ink")}>
         {title}
       </h2>
       {lead && <p className={cn("mt-5 text-lg leading-relaxed", dark ? "text-violet-100/80" : "text-ink-soft")}>{lead}</p>}
