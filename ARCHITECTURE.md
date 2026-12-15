@@ -61,17 +61,15 @@ full-bleed statement sections), animated with vendored React Bits components.
 
 ---
 
-## 2. Repository map
+## 2. Repository
 
-There are **two GitHub repositories** carrying the same `frontend/` tree, kept in
-sync by hand (they do not share git history — pushes are mirrored, not merged):
+Everything lives in one GitHub repository:
 
 | Repo | Purpose | Branch | Local path (this session) |
 |---|---|---|---|
-| `Karthikeyanb2bmarketer/aiengineformarketing` | Primary dev repo | `claude/wizardly-gauss-3ha731` (required — push only here) | `/home/user/aiengineformarketing` |
-| `Karthikeyanmuthu25/website-automation-testing` | Vercel-connected testing deploy | `main` | `/home/user/website-automation-testing` |
+| `Karthikeyanmuthu25/website-automation-testing` | The site — connected to Vercel for live testing deploys | `main` | `/home/user/website-automation-testing` |
 
-**Both repos now share this top-level layout:**
+**Top-level layout:**
 
 ```
 frontend/   The actual Next.js site — everything below lives here
@@ -80,23 +78,12 @@ database/   Empty, reserved. See database/README.md
 README.md   Repo-level orientation (shorter than this file)
 ```
 
-`aiengineformarketing` previously had an **unrelated** Create React App +
-FastAPI/MongoDB scaffold at `frontend/`/`backend/` from an earlier, different
-platform bootstrap — that was deleted; it was never wired to this project. If you
-ever see CRA/FastAPI files reappear there, they don't belong.
-
-**Vercel:** the `website-automation-testing` repo is connected to a Vercel project.
-Because the app lives in `frontend/` (not the repo root), that Vercel project's
-**Project Settings → Build and Deployment → Root Directory** must be set to
-`frontend`, and **Framework Preset** should read **Next.js** (not "Other"). Both of
-these are dashboard settings I cannot change from a coding session — if the live
-URL 404s on routes that exist in the code, this is the first thing to check.
-
-**Why two repos instead of one:** `aiengineformarketing` is the repo this Claude
-Code session is scoped to and pushes to by default. `website-automation-testing`
-was created later specifically so the user could connect it to Vercel for a live,
-clickable testing deployment without touching the main dev repo's deploy settings.
-There's no technical reason they must stay separate — just historical.
+**Vercel:** this repo is connected to a Vercel project. Because the app lives in
+`frontend/` (not the repo root), that Vercel project's **Project Settings →
+Build and Deployment → Root Directory** must be set to `frontend`, and
+**Framework Preset** should read **Next.js** (not "Other"). Both of these are
+dashboard settings I cannot change from a coding session — if the live URL
+404s on routes that exist in the code, this is the first thing to check.
 
 ---
 
@@ -248,61 +235,40 @@ assume a build passing means the page looks right.
 
 ## 5. Managing this project going forward
 
-### Option A — one Claude Code session, one repo path at a time
+### Option A — one Claude Code session
 
-This is how the project has been built so far. A session works inside
-`/home/user/aiengineformarketing/frontend` (or `/home/user/website-automation-testing/frontend`
-for the other repo), edits files directly, runs the verification sequence above,
-then commits and pushes **from inside the repo root** (`cd` up one level — git
-commands run from `aiengineformarketing/`, not `aiengineformarketing/frontend/`).
-
-Because the two repos don't share git history, **a change has to be applied and
-committed twice** — once per repo. The pattern used throughout this project:
+A session works inside `/home/user/website-automation-testing/frontend`, edits
+files directly, runs the verification sequence above, then commits and pushes
+**from inside the repo root** (`cd` up one level — git commands run from
+`website-automation-testing/`, not `website-automation-testing/frontend/`):
 
 ```bash
-# 1. Make the change in aiengineformarketing/frontend/ first, verify it builds.
-# 2. Mirror the same source edit into website-automation-testing/frontend/
-#    (either re-run the same sed/edit commands, or rsync/tar the tree across
-#    when the change touches many files):
-cd /home/user/aiengineformarketing/frontend
-tar --exclude='./node_modules' --exclude='./.next' -cf - . \
-  | (cd /home/user/website-automation-testing/frontend && tar -xf -)
-
-# 3. Commit + push each repo separately, same commit message, same attribution trailer.
-cd /home/user/aiengineformarketing && git add -A && git commit -m "..." && git push
-cd /home/user/website-automation-testing && git add -A && git commit -m "..." && git push
+cd /home/user/website-automation-testing
+git add -A
+git commit -m "..."     # include the attribution trailer the session uses
+git push origin main
 ```
 
-If the two repos drift (a change lands in one but not the other), that's the bug
-to look for first when something "looks different" between the dev checkout and
-the live Vercel URL.
+Vercel auto-deploys on every push to `main` once Root Directory is set correctly
+(see the checklist below).
 
 ### Option B — two terminals, side by side
 
-If working outside Claude Code (or alongside it), the natural split is:
+- **Terminal 1** — `cd /home/user/website-automation-testing/frontend && npm run
+  dev` — a live dev server to look at while editing content in
+  `src/content/*.ts`.
+- **Terminal 2** — free for `git status`/`git diff`/lint/typecheck/build/push
+  commands from the repo root.
 
-- **Terminal 1** — `cd /home/user/aiengineformarketing/frontend && npm run dev`
-  — a live dev server to look at while editing content in `src/content/*.ts`.
-- **Terminal 2** — free for `git status`/`git diff`/lint/build/push commands, or
-  for working the same change into the `website-automation-testing` checkout so
-  it doesn't fall out of sync.
-
-Either terminal can also just drive a second Claude Code session scoped to the
-other repo, if you'd rather delegate the mirroring step than do it by hand.
-
-### Keeping the two repos honestly in sync
-
-There is no automated sync — it's manual, by design, because the two repos serve
-different purposes (primary dev vs. Vercel testing). Before starting new work,
-it's worth confirming both are at the commit you expect:
+Before starting new work, it's worth confirming the local checkout matches
+`origin/main`:
 
 ```bash
-cd /home/user/aiengineformarketing && git log --oneline -1
-cd /home/user/website-automation-testing && git log --oneline -1
+cd /home/user/website-automation-testing
+git fetch origin main --quiet
+git log --oneline -1          # local HEAD
+git log --oneline -1 origin/main
 ```
-
-If someone asks "is X live," check which repo/branch they mean — "live" usually
-means `website-automation-testing` → `main` → Vercel, not the dev repo.
 
 ### Vercel deploy checklist (one-time, dashboard-only — not fixable from a coding session)
 
