@@ -24,7 +24,7 @@ export const nav: NavItem[] = [
   { label: "Workflows", href: "/workflows" },
   { label: "Technology", href: "/technology" },
   { label: "Industries", href: "/industries" },
-  { label: "Insights", href: "/insights" },
+  { label: "Resources", href: "/resources" },
   { label: "About", href: "/about" },
 ];
 
@@ -54,7 +54,8 @@ export const footerGroups = [
     title: "Company",
     links: [
       { label: "About e-Idea", href: "/about" },
-      { label: "Insights", href: "/insights" },
+      { label: "Resources", href: "/resources" },
+      { label: "Blog", href: "/resources/blog" },
       { label: "Book a consultation", href: "/contact" },
     ],
   },

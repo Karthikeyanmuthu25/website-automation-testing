@@ -6,7 +6,7 @@ import { insightTopics, insightFormats, plannedInsights } from "@/content/os";
 import { articles } from "@/content/articles";
 import { cn } from "@/lib/cn";
 
-export function InsightsHub() {
+export function BlogIndex() {
   const [topic, setTopic] = useState<string>("All");
   const [format, setFormat] = useState<string>("All");
 
@@ -58,7 +58,7 @@ export function InsightsHub() {
               <span className="rounded-full bg-violet-50 px-2.5 py-1 font-mono text-[10px] uppercase tracking-wider text-brand">{p.topic}</span>
               <span className="font-mono text-[10px] uppercase tracking-wider text-ink-mute">{p.format}</span>
             </div>
-            <Link href={`/insights/${p.slug}`} className="group">
+            <Link href={`/resources/blog/${p.slug}`} className="group">
               <h3 className="font-display mt-5 text-lg font-semibold leading-snug group-hover:text-brand">{p.title}</h3>
               <p className="mt-2 text-sm leading-relaxed text-ink-soft">{p.description}</p>
               <span className="mt-6 inline-block font-mono text-[11px] uppercase tracking-wider text-brand">Read article →</span>

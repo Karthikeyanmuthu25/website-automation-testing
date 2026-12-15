@@ -24,13 +24,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const a = getArticle(slug);
   if (!a) return {};
   return {
-    ...pageMetadata({ title: a.title, description: a.description, path: `/insights/${a.slug}` }),
+    ...pageMetadata({ title: a.title, description: a.description, path: `/resources/blog/${a.slug}` }),
     openGraph: {
       type: "article",
       siteName: SITE.name,
       title: `${a.title} | ${SITE.short}`,
       description: a.description,
-      url: `/insights/${a.slug}`,
+      url: `/resources/blog/${a.slug}`,
       locale: "en_US",
       publishedTime: a.publishedAt,
     },
@@ -61,7 +61,7 @@ export default async function ArticlePage({ params }: Props) {
     dateModified: a.publishedAt,
     author: { "@type": "Organization", name: SITE.name },
     publisher: { "@type": "Organization", name: SITE.name },
-    mainEntityOfPage: abs(`/insights/${a.slug}`),
+    mainEntityOfPage: abs(`/resources/blog/${a.slug}`),
   };
 
   return (
@@ -128,7 +128,7 @@ export default async function ArticlePage({ params }: Props) {
 
           <div className="mt-12 flex flex-wrap items-center gap-4 border-t border-line pt-10">
             <PrimaryCTA href="/contact?topic=insights">Build your agentic marketing system</PrimaryCTA>
-            <LinkButton href="/insights" variant="secondary">All insights</LinkButton>
+            <LinkButton href="/resources/blog" variant="secondary">All articles</LinkButton>
           </div>
         </div>
       </Section>
@@ -140,7 +140,7 @@ export default async function ArticlePage({ params }: Props) {
             {more.map((m) => (
               <Link
                 key={m.slug}
-                href={`/insights/${m.slug}`}
+                href={`/resources/blog/${m.slug}`}
                 className="flex flex-col rounded-3xl border border-line bg-white p-7 transition hover:border-brand"
               >
                 <span className="rounded-full bg-violet-50 px-2.5 py-1 font-mono text-[10px] uppercase tracking-wider text-brand">{m.topic}</span>
@@ -158,8 +158,9 @@ export default async function ArticlePage({ params }: Props) {
           articleLd,
           breadcrumbLd([
             { name: "Home", path: "/" },
-            { name: "Insights", path: "/insights" },
-            { name: a.title, path: `/insights/${a.slug}` },
+            { name: "Resources", path: "/resources" },
+            { name: "Blog", path: "/resources/blog" },
+            { name: a.title, path: `/resources/blog/${a.slug}` },
           ]),
         ]}
       />
