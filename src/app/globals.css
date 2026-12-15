@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+/* ───────── e-Idea design tokens ─────────
+   Palette is strictly purple / white / charcoal / cool grey.
+   No brown, beige, tan or earth tones anywhere. */
+@theme inline {
+  --color-brand: #45139a;
+  --color-brand-700: #36107a;
+  --color-brand-800: #2a0c60;
+  --color-brand-900: #1b0840;
+  --color-violet-25: #faf8fe;
+  --color-violet-50: #f3eefb;
+  --color-violet-100: #e7ddf8;
+  --color-violet-200: #d0bcf0;
+  --color-violet-300: #b494e6;
+  --color-violet-400: #9468da;
+  --color-violet-500: #7340c8;
+  --color-ink: #171717;
+  --color-ink-2: #262626;
+  --color-ink-soft: #52525b;
+  --color-ink-mute: #71717a;
+  --color-mist: #f5f5f7;
+  --color-line: #e4e4ea;
+  --color-night: #0f0a1f;
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-sora), var(--font-inter), ui-sans-serif, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+
+  --animate-pulse-ring: pulse-ring 2.4s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+  --animate-flow: flow 1.6s linear infinite;
+  --animate-float: float 7s ease-in-out infinite;
+
+  @keyframes pulse-ring {
+    0% { transform: scale(0.9); opacity: 0.7; }
+    80%, 100% { transform: scale(2.1); opacity: 0; }
+  }
+  @keyframes flow {
+    to { stroke-dashoffset: -24; }
+  }
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-6px); }
+  }
+}
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+html { scroll-behavior: smooth; }
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+::selection { background: #d0bcf0; color: #1b0840; }
+
+.font-display { font-family: var(--font-display); letter-spacing: -0.02em; }
+
+/* subtle grid texture for light sections */
+.bg-grid {
+  background-image:
+    linear-gradient(to right, rgba(69, 19, 154, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(69, 19, 154, 0.06) 1px, transparent 1px);
+  background-size: 56px 56px;
+  mask-image: radial-gradient(ellipse at center, #000 30%, transparent 75%);
+}
+
+.dash-flow { stroke-dasharray: 6 6; animation: flow 1.6s linear infinite; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
