@@ -20,10 +20,10 @@ export default function InsightsPage() {
       <PageHero
         eyebrow="Insights"
         title="How agentic marketing actually works."
-        sub="A content hub on agentic marketing, Claude for marketing, AI agents and GTM engineering. Editorial is in development; the planned programme is below."
+        sub="Guides and playbooks on agentic marketing, Claude for marketing, AI agents and GTM engineering, plus the planned programme we're still writing toward."
       />
       <Section>
-        <SectionHeader eyebrow="Content hub" title="Topics we'll publish on." lead={`Formats: ${insightFormats.join(" · ")}.`} />
+        <SectionHeader eyebrow="Content hub" title="Topics we publish on." lead={`Formats: ${insightFormats.join(" · ")}.`} />
         <InsightsHub />
       </Section>
       <Section tone="mist" id="newsletter">
