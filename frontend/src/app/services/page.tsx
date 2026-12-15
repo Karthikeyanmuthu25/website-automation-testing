@@ -11,7 +11,7 @@ import { pageMetadata, abs, breadcrumbLd } from "@/lib/seo";
 export const metadata = pageMetadata({
   title: "Services — Seven Connected Agentic Marketing Motions",
   description:
-    "Seven agent-powered marketing services run on one Claude-powered Marketing OS: LinkedIn-Led GTM, Signal-Based Outbound, SEO/AIO/GEO, Ad Engineering, Partner-Led GTM, ABM and Community & Event-Led GTM.",
+    "Seven agent-powered marketing services run on one Claude-powered Marketing OS: LinkedIn-Led GTM, Signal-Based Outbound, SEO/AEO/GEO, Ad Engineering, Partner-Led GTM, ABM and Community & Event-Led GTM.",
   path: "/services",
 });
 
@@ -38,7 +38,7 @@ export default function ServicesPage() {
         <div className="grid gap-4 md:grid-cols-3">
           {[
             { t: "Need pipeline conversations", d: "Start with Signal-Based Outbound and LinkedIn-Led GTM.", s: ["signal-based-outbound", "linkedin-led-gtm"] },
-            { t: "Need long-term visibility", d: "Start with SEO, AIO & GEO, supported by Ad Engineering.", s: ["seo-aio-geo", "ad-engineering"] },
+            { t: "Need long-term visibility", d: "Start with SEO, AEO & GEO, supported by Ad Engineering.", s: ["seo-aeo-geo", "ad-engineering"] },
             { t: "Selling to larger accounts", d: "Start with ABM, supported by Partner-Led and Event-Led GTM.", s: ["abm", "partner-led-gtm", "community-event-led-gtm"] },
           ].map((x) => (
             <div key={x.t} className="rounded-3xl border border-line bg-white p-7">

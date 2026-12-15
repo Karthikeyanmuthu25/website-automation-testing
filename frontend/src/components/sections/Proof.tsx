@@ -3,7 +3,7 @@ import { LinkButton } from "@/components/ui/Button";
 
 const slots = [
   { n: "01", focus: "B2B SaaS · Founder-led growth", motions: "LinkedIn-Led GTM · Signal-Based Outbound" },
-  { n: "02", focus: "AI-native startup · Category visibility", motions: "SEO, AIO & GEO · Community & Event-Led GTM" },
+  { n: "02", focus: "AI-native startup · Category visibility", motions: "SEO, AEO & GEO · Community & Event-Led GTM" },
   { n: "03", focus: "Growth-stage B2B · Account focus", motions: "ABM · Ad Engineering · Partner-Led GTM" },
 ];
 

@@ -135,7 +135,7 @@ export const services: Service[] = [
     connects: [
       { slug: "signal-based-outbound", give: "Engagement signals and warm audiences", get: "ICP insight and objection patterns" },
       { slug: "abm", give: "Content aimed at target accounts", get: "Account priorities and buying-committee roles" },
-      { slug: "seo-aio-geo", give: "Ideas validated with a live audience", get: "Search questions worth answering publicly" },
+      { slug: "seo-aeo-geo", give: "Ideas validated with a live audience", get: "Search questions worth answering publicly" },
     ],
     cta: {
       label: "Discuss your LinkedIn GTM strategy",
@@ -265,9 +265,9 @@ export const services: Service[] = [
 
   /* ───────────────────────── 03 ───────────────────────── */
   {
-    slug: "seo-aio-geo",
+    slug: "seo-aeo-geo",
     num: "03",
-    name: "SEO, AIO & GEO",
+    name: "SEO, AEO & GEO",
     short: "Search & AI",
     value: "Be found and cited, in search results and in AI answers.",
     summary:
@@ -279,7 +279,7 @@ export const services: Service[] = [
       "Content SEO",
       "Topical Authority Engineering",
       "Keyword and Search Intent Research",
-      "AI Search Optimization (AIO)",
+      "Answer Engine Optimization (AEO)",
       "Generative Engine Optimization (GEO)",
       "Entity and Semantic Optimization",
       "AI Search Visibility Monitoring",
@@ -290,17 +290,17 @@ export const services: Service[] = [
       { name: "Technical SEO Agent", role: "Audits crawlability, structure and performance issues." },
       { name: "Content SEO Agent", role: "Produces search-led briefs and drafts tied to intent." },
       { name: "Topic Cluster Agent", role: "Designs topic clusters that build authority, not just pages." },
-      { name: "AIO/GEO Research Agent", role: "Studies how AI answer platforms describe and cite your category." },
+      { name: "AEO/GEO Research Agent", role: "Studies how AI answer platforms describe and cite your category." },
       { name: "Content Optimization Agent", role: "Refreshes existing content for clarity, depth and citation-worthiness." },
       { name: "Search Performance Agent", role: "Tracks visibility, rankings and AI-answer presence over time." },
     ],
     seo: {
-      title: "SEO, AIO & GEO — Visibility in Search and AI Answers",
+      title: "SEO, AEO & GEO — Visibility in Search and AI Answers",
       description:
-        "Technical and content SEO plus AI search optimization (AIO) and generative engine optimization (GEO), delivered by specialized agents under SEO specialist management.",
+        "Technical and content SEO plus answer engine optimization (AEO) and generative engine optimization (GEO), delivered by specialized agents under SEO specialist management.",
     },
     hero: {
-      eyebrow: "Service 03 · SEO, AIO & GEO",
+      eyebrow: "Service 03 · SEO, AEO & GEO",
       headline: "Buyers now ask AI first. Make sure your category answers include you.",
       sub: "We build durable authority across classic search and AI answer engines: one content and entity strategy, monitored and improved continuously.",
     },
@@ -373,7 +373,7 @@ export const services: Service[] = [
     cta: {
       label: "Audit your search and AI visibility",
       sub: "We'll look at how you appear today and where the biggest gaps are.",
-      contactTopic: "SEO, AIO & GEO",
+      contactTopic: "SEO, AEO & GEO",
     },
   },
 
@@ -480,7 +480,7 @@ export const services: Service[] = [
       "Paid insight that improves organic and outbound too",
     ],
     connects: [
-      { slug: "seo-aio-geo", give: "Fast message and keyword test results", get: "Intent data and high-value topics" },
+      { slug: "seo-aeo-geo", give: "Fast message and keyword test results", get: "Intent data and high-value topics" },
       { slug: "signal-based-outbound", give: "Retargeting and air-cover for prospects", get: "Audiences and messaging proven in replies" },
       { slug: "community-event-led-gtm", give: "Event and webinar promotion", get: "Audience insight from live engagement" },
     ],
@@ -820,7 +820,7 @@ export const services: Service[] = [
     connects: [
       { slug: "abm", give: "Engaged accounts and attendee intelligence", get: "Target-account invite lists" },
       { slug: "partner-led-gtm", give: "Co-hosted events with partners", get: "Partner communities and speakers" },
-      { slug: "seo-aio-geo", give: "Real community questions to answer publicly", get: "Content assets for sessions and recaps" },
+      { slug: "seo-aeo-geo", give: "Real community questions to answer publicly", get: "Content assets for sessions and recaps" },
     ],
     cta: {
       label: "Plan an event-to-pipeline programme",

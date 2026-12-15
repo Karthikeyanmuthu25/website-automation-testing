@@ -34,7 +34,7 @@ export const footerGroups = [
     links: [
       { label: "LinkedIn-Led GTM", href: "/services/linkedin-led-gtm" },
       { label: "Signal-Based Outbound", href: "/services/signal-based-outbound" },
-      { label: "SEO, AIO & GEO", href: "/services/seo-aio-geo" },
+      { label: "SEO, AEO & GEO", href: "/services/seo-aeo-geo" },
       { label: "Ad Engineering", href: "/services/ad-engineering" },
       { label: "Partner-Led GTM", href: "/services/partner-led-gtm" },
       { label: "Account-Based Marketing", href: "/services/abm" },

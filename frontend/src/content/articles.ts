@@ -158,7 +158,7 @@ export const articles: Article[] = [
         heading: "This requires engineering, not willpower",
         paragraphs: [
           "Telling seven teams to “communicate more” doesn't produce this kind of connection reliably — it depends on someone remembering to flag something in a meeting that may not happen for another two weeks. Making it structural means the context each motion's agents read and write is the same context, in the same place, updated continuously rather than synced on a schedule.",
-          "That's the role of the shared Client Context layer in an agentic marketing system: one underlying model of the business that LinkedIn, outbound, SEO/AIO/GEO, ad engineering, partner, ABM and event agents all draw from and contribute back to, with Claude reasoning across all of it rather than each motion operating as an isolated project.",
+          "That's the role of the shared Client Context layer in an agentic marketing system: one underlying model of the business that LinkedIn, outbound, SEO/AEO/GEO, ad engineering, partner, ABM and event agents all draw from and contribute back to, with Claude reasoning across all of it rather than each motion operating as an isolated project.",
         ],
       },
     ],
@@ -171,10 +171,10 @@ export const articles: Article[] = [
     relatedOsLayers: ["Client Context", "Knowledge & Learning"],
   },
   {
-    slug: "seo-aio-geo-how-they-overlap",
-    topic: "SEO, AIO & GEO",
+    slug: "seo-aeo-geo-how-they-overlap",
+    topic: "SEO, AEO & GEO",
     format: "Guide",
-    title: "SEO, AIO and GEO: how they overlap and where they don't",
+    title: "SEO, AEO and GEO: how they overlap and where they don't",
     description:
       "Search visibility now spans traditional search engines, AI-powered answer engines and generative discovery platforms. A practical breakdown of what each one actually optimizes for.",
     publishedAt: "2026-12-10",
@@ -184,7 +184,7 @@ export const articles: Article[] = [
       {
         heading: "Three different systems, three different jobs",
         paragraphs: [
-          "Technical and content SEO are about ranking in traditional search engine results — Google and Bing's organic listings. AIO, AI search optimization, is about how your content is retrieved, summarized and cited inside AI-powered answer experiences like AI Overviews and AI-native search tools. GEO, generative engine optimization, is about whether your business shows up as an answer, a recommendation or a citation inside generative AI platforms and chat-based assistants when someone asks a question your business is relevant to.",
+          "Technical and content SEO are about ranking in traditional search engine results — Google and Bing's organic listings. AEO, answer engine optimization, is about how your content is retrieved, summarized and cited inside AI-powered answer experiences like AI Overviews and AI-native search tools. GEO, generative engine optimization, is about whether your business shows up as an answer, a recommendation or a citation inside generative AI platforms and chat-based assistants when someone asks a question your business is relevant to.",
           "These overlap significantly — strong topical authority and clear, well-structured content helps all three — but they are not the same discipline, and optimizing only for one leaves real visibility on the table in the others.",
         ],
       },
@@ -201,24 +201,24 @@ export const articles: Article[] = [
       {
         heading: "Where they diverge",
         paragraphs: [
-          "Traditional SEO still rewards things that AIO and GEO largely don't directly optimize for: backlink profiles, on-page keyword structure, Core Web Vitals and SERP feature competition. A page can rank well in classic organic search through strong technical execution even if an AI answer engine never cites it.",
-          "AIO and GEO instead reward how easily a system can extract a clean, quotable, correctly-attributed answer from your content — which means structure, directness and semantic clarity often matter more than keyword density. A page that technically ranks fine in Google can still be invisible to an AI answer engine if its actual answer is buried in marketing copy rather than stated plainly.",
+          "Traditional SEO still rewards things that AEO and GEO largely don't directly optimize for: backlink profiles, on-page keyword structure, Core Web Vitals and SERP feature competition. A page can rank well in classic organic search through strong technical execution even if an AI answer engine never cites it.",
+          "AEO and GEO instead reward how easily a system can extract a clean, quotable, correctly-attributed answer from your content — which means structure, directness and semantic clarity often matter more than keyword density. A page that technically ranks fine in Google can still be invisible to an AI answer engine if its actual answer is buried in marketing copy rather than stated plainly.",
           "Monitoring also differs: traditional SEO has mature tools for rank tracking. Monitoring AI search visibility — whether and how your business is being cited or recommended inside AI answers — is a newer and less standardized practice, and treating it as an afterthought means you won't notice if your visibility there is actually declining.",
         ],
       },
       {
         heading: "The practical implication",
         paragraphs: [
-          "Treating SEO, AIO and GEO as one undifferentiated “search” bucket means optimizing for the system you understand best and hoping the others follow along. They don't always. A content and technical program built for all three — not just the one with the longest track record — is what it actually takes to be found across how people search today.",
+          "Treating SEO, AEO and GEO as one undifferentiated “search” bucket means optimizing for the system you understand best and hoping the others follow along. They don't always. A content and technical program built for all three — not just the one with the longest track record — is what it actually takes to be found across how people search today.",
         ],
       },
     ],
     takeaways: [
-      "SEO, AIO and GEO share topical authority and entity clarity as fundamentals, but reward different specific signals.",
+      "SEO, AEO and GEO share topical authority and entity clarity as fundamentals, but reward different specific signals.",
       "Traditional SEO still depends on backlinks and technical ranking factors that AI answer engines don't directly weigh.",
       "AI answer visibility depends on how cleanly an answer can be extracted and attributed — and needs its own monitoring, not a rank tracker repurposed.",
     ],
-    relatedServices: ["seo-aio-geo", "ad-engineering"],
+    relatedServices: ["seo-aeo-geo", "ad-engineering"],
     relatedOsLayers: ["Marketing Agents", "Marketing Execution & Outcomes"],
   },
   {

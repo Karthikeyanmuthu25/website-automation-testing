@@ -211,7 +211,7 @@ export const crossMotionInsights = [
   },
   {
     id: "seo-ads",
-    from: "seo-aio-geo",
+    from: "seo-aeo-geo",
     to: "ad-engineering",
     title: "Search performance → paid advertising",
     text: "Queries that convert organically become keyword and message tests in paid campaigns, and vice versa.",
@@ -252,7 +252,7 @@ export const sharedAssets = [
 export const motionRoles: Record<string, string> = {
   "linkedin-led-gtm": "Creates audience and demand",
   "signal-based-outbound": "Identifies opportunities and starts conversations",
-  "seo-aio-geo": "Builds long-term organic and AI search visibility",
+  "seo-aeo-geo": "Builds long-term organic and AI search visibility",
   "ad-engineering": "Accelerates acquisition",
   "partner-led-gtm": "Creates ecosystem-driven opportunities",
   abm: "Focuses on high-value accounts",
@@ -326,7 +326,7 @@ export const workflows = [
     name: "SEO & GEO Workflow",
     purpose: "Visibility across search and AI answers, from baseline to refresh.",
     steps: ["Baseline audit", "Topic clusters", "Brief & draft", "Optimise & publish", "Monitor visibility", "Refresh"],
-    service: "seo-aio-geo",
+    service: "seo-aeo-geo",
   },
   {
     id: "paid-ads",
@@ -415,7 +415,7 @@ export const industries = [
     headline: "Multi-channel GTM for software companies with limited marketing headcount.",
     text: "Established product, clear buyer, and a need for consistent demand generation across several channels at once. This is where a connected system matters most.",
     fit: ["Founder-led or small marketing teams", "Multiple GTM channels competing for attention", "Need for a repeatable pipeline motion"],
-    leads: ["linkedin-led-gtm", "signal-based-outbound", "seo-aio-geo"],
+    leads: ["linkedin-led-gtm", "signal-based-outbound", "seo-aeo-geo"],
   },
   {
     id: "ai-technology",
@@ -423,7 +423,7 @@ export const industries = [
     headline: "Category education and credibility for fast-moving technical products.",
     text: "AI-native startups and technology vendors must explain something new, earn trust with technical and executive buyers, and show up where those buyers now research.",
     fit: ["New or emerging categories", "Ecosystem and partner dependence", "Buyers who research using AI platforms"],
-    leads: ["seo-aio-geo", "partner-led-gtm", "community-event-led-gtm"],
+    leads: ["seo-aeo-geo", "partner-led-gtm", "community-event-led-gtm"],
   },
   {
     id: "growth-stage",
@@ -443,7 +443,7 @@ export const insightTopics = [
   "Marketing Engineering",
   "AI-Native Marketing Operations",
   "GTM Engineering",
-  "SEO, AIO & GEO",
+  "SEO, AEO & GEO",
   "Signal-Based Outbound",
   "LinkedIn-Led GTM",
 ];
@@ -458,7 +458,7 @@ export const plannedInsights = [
   { topic: "Marketing Engineering", title: "Version-controlling your marketing: why prompts and workflows belong in a repository", format: "Blog" },
   { topic: "AI-Native Marketing Operations", title: "Human-in-the-loop: where approvals belong in an agent workflow", format: "Guide" },
   { topic: "GTM Engineering", title: "Connecting seven GTM motions through one shared context", format: "Playbook" },
-  { topic: "SEO, AIO & GEO", title: "SEO, AIO and GEO: how they overlap and where they don't", format: "Guide" },
+  { topic: "SEO, AEO & GEO", title: "SEO, AEO and GEO: how they overlap and where they don't", format: "Guide" },
   { topic: "Signal-Based Outbound", title: "Choosing buying signals worth acting on", format: "Playbook" },
   { topic: "LinkedIn-Led GTM", title: "From founder voice guide to weekly content system", format: "Template" },
 ];

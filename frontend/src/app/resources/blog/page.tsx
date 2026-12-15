@@ -10,7 +10,7 @@ import Link from "next/link";
 export const metadata = pageMetadata({
   title: "Blog — Agentic Marketing, Claude for Marketing & GTM Engineering",
   description:
-    "Guides, playbooks and perspectives on agentic marketing, Claude for marketing, AI marketing agents, GTM engineering, SEO/AIO/GEO, signal-based outbound and LinkedIn-led GTM.",
+    "Guides, playbooks and perspectives on agentic marketing, Claude for marketing, AI marketing agents, GTM engineering, SEO/AEO/GEO, signal-based outbound and LinkedIn-led GTM.",
   path: "/resources/blog",
 });
 
